@@ -3,15 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>650 Group AI</title>
+<title>650 Group AI: GPU benchmarks, model testing and hosting</title>
 <meta name="description" content="650 Group AI measures and serves large language models: GPU inference benchmarks, model quality testing, and model hosting on rented GPUs.">
-<link rel="icon" href="logo.png?v=2">
+<link rel="canonical" href="https://650group.ai/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="650 Group AI">
+<meta property="og:title" content="650 Group AI: GPU benchmarks, model testing and hosting">
+<meta property="og:description" content="650 Group AI measures and serves large language models: GPU inference benchmarks, model quality testing, and model hosting on rented GPUs.">
+<meta property="og:url" content="https://650group.ai/">
+<meta property="og:image" content="https://650group.ai/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="650 Group AI: Measured, reliable access to open AI models">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://650group.ai/social-preview.png">
+<meta name="theme-color" content="#c6231e">
 <style>
   /* 650 Group report-cover look (same as the /results report): red stripe down the left edge, logo top-right,
      dark bold left-aligned titles, red accents, square cards with a red left edge */
-  :root { --red:#c6231e; --page:#ffffff; --surface:#ffffff; --ink:#231f20; --ink2:#575757; --grid:#e8e8eb; --axis:#cfcfcf; }
+  :root { --red:#c6231e; --page:#ffffff; --surface:#ffffff; --ink:#231f20; --ink2:#575757; --grid:#e8e8eb; --axis:#cfcfcf; --link:#c6231e; }
   @media (prefers-color-scheme: dark) {
-    :root { --page:#0d0d0d; --surface:#1a1a19; --ink:#f0efec; --ink2:#c3c2b7; --grid:#2c2c2a; --axis:#383835; }
+    :root { --page:#0d0d0d; --surface:#1a1a19; --ink:#f0efec; --ink2:#c3c2b7; --grid:#2c2c2a; --axis:#383835; --link:#ff6b5e; }
     .cover .logo { background:#fff; padding:4px 8px; }
   }
   * { box-sizing:border-box; }
@@ -20,13 +35,13 @@
           background:var(--page); max-width:1100px; margin:0 auto; border-left:16px solid var(--red);
           padding:22px 30px 30px; box-shadow:0 0 0 1px var(--grid); min-height:100vh; }
   .cover { display:grid; grid-template-columns:1fr auto; align-items:start; gap:10px; padding:6px 0 18px; }
-  .cover .kick { color:var(--red); font-weight:700; letter-spacing:.6px; font-size:12px; text-transform:uppercase; }
+  .cover .kick { color:var(--link); font-weight:700; letter-spacing:.6px; font-size:12px; text-transform:uppercase; }
   .cover .logo { height:52px; display:block; }
   .cover h1 { font-size:34px; line-height:1.2; font-weight:700; margin:46px 0 0; grid-column:1/-1; max-width:780px; }
   .cover .sub { grid-column:1/-1; margin:14px 0 0; color:var(--ink2); font-size:18px; max-width:700px; }
   .cover .cta { grid-column:1/-1; margin-top:22px; }
   nav.links { grid-column:1/-1; margin-top:10px; font-size:14px; }
-  nav.links a { color:var(--red); text-decoration:underline; margin-right:16px; }
+  nav.links a { color:var(--link); text-decoration:underline; margin-right:16px; }
   .btn { display:inline-block; background:var(--red); color:#fff; padding:10px 18px; text-decoration:none; font-weight:700; }
   h2 { font-size:20px; font-weight:700; margin:34px 0 14px; padding:7px 0; border-top:1px solid var(--ink); border-bottom:1px solid var(--grid); }
   .tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; }
@@ -36,7 +51,7 @@
   .tile p { margin:0; color:var(--ink2); font-size:15px; }
   ul.facts { padding-left:20px; margin:0; }
   ul.facts li { margin:6px 0; }
-  .page a { color:var(--red); }
+  .page a { color:var(--link); }
   .page a.btn { color:#fff; }
   footer { margin-top:40px; padding-top:10px; border-top:1px solid var(--grid); color:var(--ink2); font-size:13px; }
   @media (max-width:700px) {
@@ -50,11 +65,11 @@
 <div class="page">
   <div class="cover">
     <div><div class="kick">650 Group AI</div></div>
-    <img class="logo" src="logo.png?v=2" alt="650 Group logo">
+    <img class="logo" src="logo.png?v=3" alt="650 Group logo">
     <h1>Measured, reliable access to open AI models</h1>
     <p class="sub">650 Group AI tests large language models on real GPU hardware, measuring speed, quality and cost per token, and serves the models that come out ahead.</p>
     <nav class="links"><a href="#what">What we do</a><a href="#how">How we work</a><a href="#contact">Contact</a></nav>
-    <div class="cta"><a class="btn" href="#contact">Get in touch</a></div>
+    <div class="cta"><a class="btn" href="mailto:info@650group.ai?subject=Hello%20650%20Group%20AI">Email us: info@650group.ai</a></div>
   </div>
 
   <h2 id="what">What we do</h2>
@@ -81,9 +96,11 @@
   </ul>
 
   <h2 id="contact">Contact</h2>
-  <p>For partnerships, model hosting or benchmark data, email <a href="mailto:info@650group.ai">info@650group.ai</a>.</p>
+  <p>For partnerships, model hosting or benchmark data, we would like to hear from you.</p>
+  <p><a class="btn" href="mailto:info@650group.ai?subject=Hello%20650%20Group%20AI">Email us: info@650group.ai</a></p>
 
   <footer>&copy; 2026 650 Group AI, LLC &middot; <a href="data-policy.html">Data policy</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></footer>
 </div>
+<script data-goatcounter="https://650group.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
