@@ -1,0 +1,9 @@
+[
+ {
+  "page": "qwen4-35b-a3b",
+  "model": "Qwen4-35B-A3B-FP8",
+  "score": 91.8,
+  "moe": 2.3,
+  "date": "2026-12-04"
+ }
+]
